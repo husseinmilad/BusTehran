@@ -8,7 +8,13 @@ export const metadata: Metadata = {
   description: "مسیریابی و جست‌وجوی ایستگاه‌ها و خطوط اتوبوس تندرو، شهری و مکمل تهران",
   manifest: "/manifest.webmanifest",
   applicationName: "تهران‌رو",
-  icons: { icon: "/icon.svg", apple: "/icons/icon-192.png" },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icons/icon-192.svg", type: "image/svg+xml", sizes: "192x192" }
+    ],
+    apple: [{ url: "/icons/icon-192.svg", type: "image/svg+xml" }]
+  },
   appleWebApp: { capable: true, title: "تهران‌رو", statusBarStyle: "default" },
 };
 export const viewport: Viewport = { themeColor: "#087b68", width: "device-width", initialScale: 1 };
